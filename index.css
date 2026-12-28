@@ -26,7 +26,7 @@ p {
 }
 
 time {
-    color: red;
+    color: rgb(170, 114, 114);
     font-weight: bold;
     font-size: 20px;
     background-color: yellow;
