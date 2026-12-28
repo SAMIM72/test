@@ -29,7 +29,7 @@ time {
     color: rgb(170, 114, 114);
     font-weight: bold;
     font-size: 20px;
-    background-color: yellow;
+    background-color: rgb(99, 99, 10);
     padding: 5px;
     border-radius: 5px;
 }
