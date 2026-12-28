@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* x */
+
+.container {
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+    background-color: #e8f5e9;
+    padding: 30px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: darkgreen;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+time {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    background-color: yellow;
+    padding: 5px;
+    border-radius: 5px;
+}
